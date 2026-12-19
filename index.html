@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no, maximum-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Kalender" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <script>
+      (() => {
+        try {
+          const settings = JSON.parse(localStorage.getItem('kalender_settings') || '{"theme":"dark"}')
+          if (settings.theme !== 'light') document.documentElement.classList.add('dark')
+        } catch {
+          document.documentElement.classList.add('dark')
+        }
+      })()
+    </script>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      html, body, #root {
+        background: #000000;
+      }
+      body {
+        margin: 0;
+      }
+    </style>
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icon-black.png" />
+    <title>Kalender</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
