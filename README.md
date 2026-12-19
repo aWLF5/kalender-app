@@ -4,7 +4,7 @@ A mobile-first calendar and to-do app for my own daily planning. It installs to 
 
 **Live:** https://kalender-app-plum.vercel.app
 
-Built with AI coding agents (Cursor, now Grok Build) as a personal side project in 2026.
+Built with AI coding agent Grok Build as a personal side project in 2026.
 
 ## Features
 
