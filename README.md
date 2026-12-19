@@ -1,6 +1,6 @@
 # Kalender – Calendar & To-do PWA
 
-A mobile-first calendar and to-do app, built as a free alternative to TickTick Premium for my own daily planning. It installs to the iPhone home screen as a Progressive Web App and works offline.
+A mobile-first calendar and to-do app for my own daily planning. It installs to the iPhone home screen as a Progressive Web App and works offline.
 
 **Live:** https://kalender-app-plum.vercel.app
 
